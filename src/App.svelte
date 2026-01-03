@@ -1,6 +1,6 @@
 <script>
   // @ts-nocheck
-  import { fade, fly, scale } from "svelte/transition";
+ import { fade, fly, scale } from "svelte/transition";
   import { tweened } from "svelte/motion";
   import { cubicOut } from "svelte/easing";
   import { onMount } from "svelte";
