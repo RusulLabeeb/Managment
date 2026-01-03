@@ -289,7 +289,6 @@
           >
         </div>
       </div>
-      <p class="auth-text">Auth Code: <span id="authCode">---</span></p>
       <div class="history-title">History</div>
       <div class="list">
         {#each expenses as ex (ex.id)}
